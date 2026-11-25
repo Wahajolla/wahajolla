@@ -4,7 +4,8 @@
 - ⚛️ I've been building React and TypeScript products for 5+ years in fintech, banking and tech, and I take them end-to-end into Node.js/NestJS services and cloud infrastructure.
 - 🤖 Most of my impact is leverage work: AI-assisted development workflows and internal tooling that make whole teams faster.
 - 🧱 I architect multi-team frontends in Nx monorepos and own the design system they build on.
-- 🏦 Before WebPros I worked on lending products at Sber, and before that did R&D at NUST MISIS.
+- 🏦 Before WebPros I worked on lending products at Sber.
+- 🏭 I started out as an R&D software engineer at NUST MISIS, building industrial software for a mining holding: an energy-consumption analysis system, research proofs of concept and process automation, plus co-authored articles on Industry 4.0.
 - 🎓 MSc in Computer Science, NUST MISIS.
 - ✉️ You can shoot me an email at [kondratev.ei.dev@gmail.com](mailto:kondratev.ei.dev@gmail.com).
 
