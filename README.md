@@ -1,32 +1,19 @@
-<h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you</h1>
+# Hi there 👋 I'm Egor
 
-I'm Egor, Frontend developer. 
+- 💻 I'm a Fullstack / Product Engineer, Software Engineer III at [WebPros](https://webpros.com).
+- ⚛️ I've been building React and TypeScript products for 5+ years in fintech, banking and tech, and I take them end-to-end into Node.js/NestJS services and cloud infrastructure.
+- 🤖 Most of my impact is leverage work: AI-assisted development workflows and internal tooling that make whole teams faster.
+- 🧱 I architect multi-team frontends in Nx monorepos and own the design system they build on.
+- 🏦 Before WebPros I worked on lending products at Sber, and before that did R&D at NUST MISIS.
+- 🎓 MSc in Computer Science, NUST MISIS.
+- ✉️ You can shoot me an email at [kondratev.ei.dev@gmail.com](mailto:kondratev.ei.dev@gmail.com).
 
-<h3>Things I code with</h3>
+#### My CV: [Egor Kondratev.pdf](https://raw.githubusercontent.com/Wahajolla/wahajolla/main/cv.pdf)
 
-<p>
-  <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&logo=react&logoColor=white" />
-  <img alt="Webpack" src="https://img.shields.io/badge/-Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=white" /> 
-  <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="redux" src="https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
-  <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img alt="npm" src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white" />
-  <img alt="eslint" src="https://img.shields.io/badge/ESLint-4B3263?style=flat-square&logo=eslint&logoColor=white" />
-  <img alt="html5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img alt="css3" src="https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white" />
-  <img alt="tailwind" src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white" />
-    <img alt="antd" src="https://img.shields.io/badge/-AntDesign-%230170FE?style=flat-square&logo=ant-design&logoColor=white" />
-    <img alt="nextjs" src="https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white" />
-  <img alt="Nodejs" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" />
-</p>
+## 🛠 Things I code with
 
-  </tbody>
-</table>
+![TypeScript](https://img.shields.io/badge/typescript-%233178C6.svg?&style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?&style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/next.js-%23000000.svg?&style=for-the-badge&logo=nextdotjs&logoColor=white) ![Redux](https://img.shields.io/badge/redux%20toolkit-%23764ABC.svg?&style=for-the-badge&logo=redux&logoColor=white) ![TanStack Query](https://img.shields.io/badge/tanstack%20query-%23FF4154.svg?&style=for-the-badge&logo=reactquery&logoColor=white) ![Nx](https://img.shields.io/badge/nx-%23143055.svg?&style=for-the-badge&logo=nx&logoColor=white) ![Storybook](https://img.shields.io/badge/storybook-%23FF4785.svg?&style=for-the-badge&logo=storybook&logoColor=white) ![MUI](https://img.shields.io/badge/mui-%23007FFF.svg?&style=for-the-badge&logo=mui&logoColor=white) ![Tailwind](https://img.shields.io/badge/tailwind-%2306B6D4.svg?&style=for-the-badge&logo=tailwindcss&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?&style=for-the-badge&logo=figma&logoColor=white) ![Node.js](https://img.shields.io/badge/node.js-%235FA04E.svg?&style=for-the-badge&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?&style=for-the-badge&logo=nestjs&logoColor=white) ![GraphQL](https://img.shields.io/badge/graphql-%23E10098.svg?&style=for-the-badge&logo=graphql&logoColor=white) ![OpenAPI](https://img.shields.io/badge/openapi-%236BA539.svg?&style=for-the-badge&logo=openapiinitiative&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgres-%234169E1.svg?&style=for-the-badge&logo=postgresql&logoColor=white) ![Jest](https://img.shields.io/badge/jest-%23C21325.svg?&style=for-the-badge&logo=jest&logoColor=white) ![Testing Library](https://img.shields.io/badge/testing%20library-%23E33332.svg?&style=for-the-badge&logo=testinglibrary&logoColor=white) ![Playwright](https://img.shields.io/badge/playwright-%232EAD33.svg?&style=for-the-badge&logo=playwright&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?&style=for-the-badge&logo=vite&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?&style=for-the-badge&logo=webpack&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%232496ED.svg?&style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326CE5.svg?&style=for-the-badge&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/aws-%23232F3E.svg?&style=for-the-badge&logo=amazonwebservices&logoColor=white) ![Prometheus](https://img.shields.io/badge/prometheus-%23E6522C.svg?&style=for-the-badge&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?&style=for-the-badge&logo=grafana&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/opentelemetry-%23000000.svg?&style=for-the-badge&logo=opentelemetry&logoColor=white) ![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?&style=for-the-badge&logo=sentry&logoColor=white) ![Claude](https://img.shields.io/badge/claude-%23D97757.svg?&style=for-the-badge&logo=claude&logoColor=white)
 
-<h3>Contact me</h3>
+## 🤝 Contact me
 
-<p>
-<a href="https://github.com/wahajolla" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a>
-<a href="https://t.me/wahajolla" target="_blank"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
- </p>
+[![kondratev.ei.dev@gmail.com](https://img.shields.io/badge/kondratev.ei.dev@gmail.com-%23EA4335.svg?&style=for-the-badge&logo=gmail&logoColor=white)](mailto:kondratev.ei.dev@gmail.com) [![LinkedIn](https://img.shields.io/badge/linkedin-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wahajolla/) [![Telegram](https://img.shields.io/badge/telegram-%2326A5E4.svg?&style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/wahajolla)
