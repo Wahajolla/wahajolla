@@ -7,6 +7,7 @@
 - 🏦 Before WebPros I worked on lending products at Sber.
 - 🏭 I started out as an R&D software engineer at NUST MISIS, building industrial software for a mining holding: an energy-consumption analysis system, research proofs of concept and process automation, plus co-authored articles on Industry 4.0.
 - 🎓 MSc in Computer Science, NUST MISIS.
+- 🌐 My site: [wahajolla.me](https://wahajolla.me).
 - ✉️ You can shoot me an email at [kondratev.ei.dev@gmail.com](mailto:kondratev.ei.dev@gmail.com).
 
 #### My CV: [Egor Kondratev.pdf](https://raw.githubusercontent.com/Wahajolla/wahajolla/main/cv.pdf)
@@ -17,4 +18,4 @@
 
 ## 🤝 Contact me
 
-[![kondratev.ei.dev@gmail.com](https://img.shields.io/badge/kondratev.ei.dev@gmail.com-%23EA4335.svg?&style=for-the-badge&logo=gmail&logoColor=white)](mailto:kondratev.ei.dev@gmail.com) [![LinkedIn](https://img.shields.io/badge/linkedin-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wahajolla/) [![Telegram](https://img.shields.io/badge/telegram-%2326A5E4.svg?&style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/wahajolla)
+[![wahajolla.me](https://img.shields.io/badge/wahajolla.me-%23000000.svg?&style=for-the-badge&logo=googlechrome&logoColor=white)](https://wahajolla.me) [![kondratev.ei.dev@gmail.com](https://img.shields.io/badge/kondratev.ei.dev@gmail.com-%23EA4335.svg?&style=for-the-badge&logo=gmail&logoColor=white)](mailto:kondratev.ei.dev@gmail.com) [![LinkedIn](https://img.shields.io/badge/linkedin-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wahajolla/) [![Telegram](https://img.shields.io/badge/telegram-%2326A5E4.svg?&style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/wahajolla)
